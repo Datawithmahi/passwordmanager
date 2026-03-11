@@ -1,0 +1,62 @@
+.app-container {
+  background-color: #9ba9eb;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: Roboto;
+}
+
+.logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.top-container {
+  background-color: #5763a5;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.form h1 {
+  color: #ffffff;
+}
+
+.input-container {
+  display: flex;
+  background-color: #f8fafc;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+.input-container img {
+  width: 20px;
+  margin-right: 8px;
+}
+
+.bottom-container {
+  background-color: #5763a5;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.search-container {
+  display: flex;
+  margin-left: auto;
+  background-color: #f8fafc;
+  padding: 5px;
+}
+
+.no-passwords {
+  text-align: center;
+  color: white;
+}
+
+.passwords-list {
+  list-style-type: none;
+  padding-left: 0;
+}

@@ -1,0 +1,13 @@
+.password-item {
+  background-color: #f8fafc;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.password-item button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
